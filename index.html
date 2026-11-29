@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="refresh" content="0; url=https://86.2203.fyi/">
-<link rel="canonical" href="https://86.2203.fyi/">
+<meta http-equiv="refresh" content="0; url=https://knet.2203.fyi/">
+<link rel="canonical" href="https://knet.2203.fyi/">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
 <title>2203.fyi</title>
@@ -13,13 +13,13 @@
   ============================================================
   2203.fyi -- root domain forward
   This repo (root) is the bare 2203.fyi domain. It doesn't hold real
-  content of its own -- it just forwards to 86.2203.fyi (k-NET), so
+  content of its own -- it just forwards to knet.2203.fyi (k-NET), so
   visiting the root domain never leaves someone looking at a stale
   duplicate of a sibling page. Two redirect mechanisms, belt and
   suspenders: the <meta http-equiv="refresh"> above fires even with
   JS disabled, and location.replace() below fires instantly for
   everyone else -- replace() specifically so this page never lands in
-  browser history (no back-button loop between here and 86.2203.fyi).
+  browser history (no back-button loop between here and knet.2203.fyi).
   The visible markup below is just the no-JS/slow-network fallback: a
   manual link, styled to match k-NET's own terminal aesthetic so nobody
   sees an unstyled flash even for the split second before the redirect
@@ -86,11 +86,11 @@
 
 <body>
   <p class="redirect">
-    <span class="prompt">$</span> forwarding to <a href="https://86.2203.fyi/">86.2203.fyi</a><span class="cursor">&nbsp;</span>
+    <span class="prompt">$</span> forwarding to <a href="https://knet.2203.fyi/">knet.2203.fyi</a><span class="cursor">&nbsp;</span>
   </p>
 
   <script>
-    location.replace('https://86.2203.fyi/');
+    location.replace('https://knet.2203.fyi/');
   </script>
 </body>
 </html>
